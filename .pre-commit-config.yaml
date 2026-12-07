@@ -29,7 +29,6 @@ repos:
     rev: 26.10.0
     hooks:
     -   id: black
-        args: [--check, --diff]
         exclude: ^tests/test_cases/example_unicode.py
 -   repo: https://github.com/PyCQA/flake8
     rev: 7.4.1

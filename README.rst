@@ -124,7 +124,7 @@ RST303 Unknown directive type "XXX".
 RST304 Unknown interpreted text role "XXX".
 RST305 Undefined substitution referenced: "XXX".
 RST306 Unknown target name: "XXX".
-RST307 Error in "XXX" directive:
+RST307 Error in "XXX" directive: XXXXXX
 RST308 Duplicate target name, cannot be used as a unique reference: "XXX".
 RST309 Unexpected section title. *(replaced RST401 in docutils v0.22)*
 RST399 Previously unseen major error, not yet assigned a unique code.
@@ -161,7 +161,7 @@ RST903 Failed to lint docstring
 Installation and usage
 ----------------------
 
-Python 3.8 or later now required. Earlier versions did support Python 2.7, use
+Python 3.10 or later now required. Earlier versions did support Python 2.7, use
 v0.0.14 if required.
 
 We recommend installing the plugin using pip, which handles the dependencies::
@@ -248,7 +248,10 @@ Version History
 ======= ========== ===========================================================
 Version Released   Changes
 ------- ---------- -----------------------------------------------------------
-v0.4.1  *Pending*  - Requires Python 3.10 or later.
+v0.4.1  2026-12-11 - Report full RST message instead of first line only
+                     (contribution from
+                     `Julien Schueller <https://github.com/jschueller>`_).
+                   - Requires Python 3.10 or later.
 v0.4.0  2025-10-06 - Tested with docutils v0.22.2
                    - Adds `RST308` for duplicated target names.
                    - Adds `RST309` replacing `RST401` (downgraded severity).

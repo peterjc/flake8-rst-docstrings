@@ -6,7 +6,6 @@ build-backend = 'setuptools.build_meta'
 name = 'flake8-rst-docstrings'
 description = 'Python docstring reStructuredText (RST) validator for flake8'
 keywords = ['strings', 'formatting', 'style', 'docstrings', 'reStructuredText']
-license = {text = 'MIT'}
 readme = 'README.rst'
 authors = [
   {name = 'Peter J. A. Cock'}
@@ -14,11 +13,12 @@ authors = [
 maintainers = [
   {name = 'Peter J. A. Cock', email = 'p.j.a.cock@googlemail.com'}
 ]
+license = "MIT"
+license-files = ["LICENSE.rst"]
 classifiers = [
   'Development Status :: 4 - Beta',
   'Intended Audience :: Developers',
   'Framework :: Flake8',
-  'License :: OSI Approved :: MIT License',
   'Operating System :: OS Independent',
   'Topic :: Software Development :: Libraries :: Python Modules',
   'Topic :: Software Development :: Quality Assurance',
